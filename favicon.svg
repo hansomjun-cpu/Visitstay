@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="비짓스테이">
+  <rect width="64" height="64" rx="14" fill="#12100d"/>
+  <path d="M13 50V35.5C13 24.7 21.5 16 32 16s19 8.7 19 19.5V50h-9.5V35.5c0-5.4-4.2-9.8-9.5-9.8s-9.5 4.4-9.5 9.8V50z" fill="#e0a85c"/>
+  <circle cx="32" cy="31.5" r="3.4" fill="#f7f0e4"/>
+  <path d="M26 54h12" stroke="#e0a85c" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
